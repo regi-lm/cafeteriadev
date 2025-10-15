@@ -1,0 +1,42 @@
+
+@media screen and (max-width: 768px) {
+
+    /* HEADER */
+    header {
+        padding: 5px;
+    }
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .logo {
+        font-size: 1.5rem;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    /* HERO */
+    .hero-conteudo {
+        text-align: center;
+    }
+
+    .hero-conteudo h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-conteudo P {
+        font-size: 1.5rem;
+    }
+
+    /* h2 */
+    .sobre h2, .produtos h2, .localizacao h2 {
+        font-size: 2.2rem;
+    }
+
+    footer {
+        font-size: 0.9rem;
+    }
+}
